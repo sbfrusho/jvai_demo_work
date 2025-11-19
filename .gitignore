@@ -1,0 +1,25 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.idea/
+.vscode/
+*.iml
+
+# Android
+*.apk
+*.ap_
+*.keystore
+
+# iOS
+Pods/
+DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.flutter-plugins
+*.flutter-plugins-dependencies
+
+# Misc
+*.log
+*.tmp
